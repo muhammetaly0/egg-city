@@ -1,0 +1,807 @@
+fileFormatVersion: 2
+guid: 8a902d3738b7b1e4f8ffa233561e7c50
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8013866883519893117
+    second: kulelert_0
+  - first:
+      213: -2774173282617026807
+    second: kulelert_1
+  - first:
+      213: 6230323430448225904
+    second: kulelert_2
+  - first:
+      213: 5539330304494737051
+    second: kulelert_3
+  - first:
+      213: 391867393553076935
+    second: kulelert_4
+  - first:
+      213: -2808797320134532003
+    second: kulelert_5
+  - first:
+      213: -8803583837835348276
+    second: kulelert_6
+  - first:
+      213: 6901602240963303941
+    second: kulelert_7
+  - first:
+      213: 6300430969413121164
+    second: kulelert_8
+  - first:
+      213: 4500004105526856681
+    second: kulelert_9
+  - first:
+      213: 798963674459888296
+    second: kulelert_10
+  - first:
+      213: 4604547970989339085
+    second: kulelert_11
+  - first:
+      213: 4880637984759944510
+    second: kulelert_12
+  - first:
+      213: 1370956475338493614
+    second: kulelert_13
+  - first:
+      213: 4184102367940568021
+    second: kulelert_14
+  - first:
+      213: -4964339713797870520
+    second: kulelert_15
+  - first:
+      213: 2740213744277203026
+    second: kulelert_16
+  - first:
+      213: -1774848244775186060
+    second: kulelert_17
+  - first:
+      213: 3725155320742716851
+    second: kulelert_18
+  - first:
+      213: 359823126104601722
+    second: kulelert_19
+  - first:
+      213: 4823393721139607689
+    second: kulelert_20
+  - first:
+      213: 3842755625981675276
+    second: kulelert_21
+  - first:
+      213: 4556699607045505792
+    second: kulelert_22
+  - first:
+      213: 7128185816878715020
+    second: kulelert_23
+  - first:
+      213: 8837231850206996195
+    second: kulelert_24
+  - first:
+      213: 5182851796505195753
+    second: kulelert_25
+  - first:
+      213: -8228320188941179242
+    second: kulelert_26
+  - first:
+      213: -6291185600156413198
+    second: kulelert_27
+  - first:
+      213: -4109776756775006129
+    second: kulelert_28
+  - first:
+      213: 8964701738804565438
+    second: kulelert_29
+  - first:
+      213: -1769879793268940730
+    second: kulelert_30
+  - first:
+      213: -1181463096761660752
+    second: kulelert_31
+  - first:
+      213: 6881955581734602116
+    second: kulelert_32
+  - first:
+      213: 24102914120914557
+    second: kulelert_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kulelert_1
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 4
+        width: 51
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5, y: 0.06684857}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9079b3009182089d0800000000000000
+      internalID: -2774173282617026807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 3
+        width: 52
+        height: 45
+      alignment: 9
+      pivot: {x: 0.4999758, y: 0.09155948}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ed8ab762e867650800000000000000
+      internalID: 6230323430448225904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_4
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 6
+        width: 50
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5192139, y: 0.0358931}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c21ac77151307500800000000000000
+      internalID: 391867393553076935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_7
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 6
+        width: 50
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5007706, y: 0.03699189}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a58a10caa67cf50800000000000000
+      internalID: 6901602240963303941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_9
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 6
+        width: 51
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5099781, y: 0.037072}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb4ab554e9337e30800000000000000
+      internalID: 4500004105526856681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_10
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 6
+        width: 54
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5372693, y: 0.04113333}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa5f949a3d761b00800000000000000
+      internalID: 798963674459888296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_12
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 5
+        width: 56
+        height: 70
+      alignment: 9
+      pivot: {x: 0.5531763, y: 0.030720465}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3515ee63628bb340800000000000000
+      internalID: 4880637984759944510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_14
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 5
+        width: 56
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5539224, y: 0.030895606}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3e7f07feae01a30800000000000000
+      internalID: 4184102367940568021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_16
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 5
+        width: 56
+        height: 68
+      alignment: 9
+      pivot: {x: 0.5531932, y: 0.031052863}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2582944d1e1370620800000000000000
+      internalID: 2740213744277203026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_18
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 5
+        width: 56
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5531932, y: 0.03440844}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5a60a070962b330800000000000000
+      internalID: 3725155320742716851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_19
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 5
+        width: 55
+        height: 92
+      alignment: 9
+      pivot: {x: 0.564078, y: 0.023446037}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a747f6d0a395ef400800000000000000
+      internalID: 359823126104601722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_20
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 5
+        width: 52
+        height: 89
+      alignment: 9
+      pivot: {x: 0.557677, y: 0.02390831}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9883060b80320f240800000000000000
+      internalID: 4823393721139607689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_21
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 5
+        width: 47
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5105669, y: 0.023408182}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07854dc1e5345530800000000000000
+      internalID: 3842755625981675276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_22
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 5
+        width: 49
+        height: 87
+      alignment: 9
+      pivot: {x: 0.4880807, y: 0.024001626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0030c127626ac3f30800000000000000
+      internalID: 4556699607045505792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_23
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 4
+        width: 51
+        height: 91
+      alignment: 9
+      pivot: {x: 0.5096866, y: 0.023535373}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c809804db376ce260800000000000000
+      internalID: 7128185816878715020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_24
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 4
+        width: 56
+        height: 90
+      alignment: 9
+      pivot: {x: 0.553094, y: 0.023782205}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e62b5dcb8724aa70800000000000000
+      internalID: 8837231850206996195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_25
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 4
+        width: 58
+        height: 92
+      alignment: 9
+      pivot: {x: 0.568715, y: 0.023299377}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4ff2ebf303de740800000000000000
+      internalID: 5182851796505195753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_26
+      rect:
+        serializedVersion: 2
+        x: 1191
+        y: 2
+        width: 60
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5668213, y: 0.045639575}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6966cf732622fcd80800000000000000
+      internalID: -8228320188941179242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_27
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 4
+        width: 53
+        height: 93
+      alignment: 9
+      pivot: {x: 0.50930035, y: 0.022746429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2df9e570831b8a0800000000000000
+      internalID: -6291185600156413198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_28
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 4
+        width: 58
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5515831, y: 0.02328177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40d44270d327f6c0800000000000000
+      internalID: -4109776756775006129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_29
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 4
+        width: 60
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5670064, y: 0.02271323}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb5d5c20cb4096c70800000000000000
+      internalID: 8964701738804565438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_30
+      rect:
+        serializedVersion: 2
+        x: 1471
+        y: 4
+        width: 61
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5571609, y: 0.024043165}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640201b84bf1077e0800000000000000
+      internalID: -1769879793268940730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_31
+      rect:
+        serializedVersion: 2
+        x: 1546
+        y: 4
+        width: 58
+        height: 111
+      alignment: 9
+      pivot: {x: 0.49965695, y: 0.01906635}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bac94ab2999a9fe0800000000000000
+      internalID: -1181463096761660752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kulelert_32
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 4
+        width: 58
+        height: 108
+      alignment: 9
+      pivot: {x: 0.5000021, y: 0.01951988}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485ce41b32e918f50800000000000000
+      internalID: 6881955581734602116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 9a5c8deed3ce3624aad46637df5b0fee
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kulelert_0: 8013866883519893117
+      kulelert_1: -2774173282617026807
+      kulelert_10: 798963674459888296
+      kulelert_11: 4604547970989339085
+      kulelert_12: 4880637984759944510
+      kulelert_13: 1370956475338493614
+      kulelert_14: 4184102367940568021
+      kulelert_15: -4964339713797870520
+      kulelert_16: 2740213744277203026
+      kulelert_17: -1774848244775186060
+      kulelert_18: 3725155320742716851
+      kulelert_19: 359823126104601722
+      kulelert_2: 6230323430448225904
+      kulelert_20: 4823393721139607689
+      kulelert_21: 3842755625981675276
+      kulelert_22: 4556699607045505792
+      kulelert_23: 7128185816878715020
+      kulelert_24: 8837231850206996195
+      kulelert_25: 5182851796505195753
+      kulelert_26: -8228320188941179242
+      kulelert_27: -6291185600156413198
+      kulelert_28: -4109776756775006129
+      kulelert_29: 8964701738804565438
+      kulelert_3: 5539330304494737051
+      kulelert_30: -1769879793268940730
+      kulelert_31: -1181463096761660752
+      kulelert_32: 6881955581734602116
+      kulelert_33: 24102914120914557
+      kulelert_4: 391867393553076935
+      kulelert_5: -2808797320134532003
+      kulelert_6: -8803583837835348276
+      kulelert_7: 6901602240963303941
+      kulelert_8: 6300430969413121164
+      kulelert_9: 4500004105526856681
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
